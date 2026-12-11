@@ -2,7 +2,7 @@
 
 ## Student Details
 - **Name:** Pramod M.
-- **Registration Number:** YOUR_REGISTRATION_NUMBER
+- **Registration Number:** 24UG00532
 - **University:** Chanakya University
 
 ## Project Details
